@@ -1,0 +1,3 @@
+messages:
+  giveMoney: '[ACTION_BAR] {S}+[amount] %satecore_eco_symbol%'
+  reloaded: '{SP} Плагин перезагружен!'
